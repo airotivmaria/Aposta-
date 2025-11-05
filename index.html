@@ -6,9 +6,9 @@
     <title>Apostaí</title>
 </head>
 <body>
-    <header>
-        <div><h1>Leilões ativos</h1></div>
-        <nav>
+    <header id="cabecalho">
+        <div class="titulo"><h1>Leilões ativos</h1></div>
+        <nav class="menu-navegacao">
             <ul>
                 <li><a href="login.html">Login</a></li>
                 <li><a href="cadastro.html">Cadastro</a></li>
@@ -16,5 +16,55 @@
         </nav>  
     </header>
     
+    <main>
+        <section class="secao-pesquisa">
+            <h2>Pesquisar Itens do Leilão</h2>
+
+            <form role="search" class="form-pesquisa">
+                <input type="search" placeholder="Digite o nome do item..." aria-label="Campo de pesquisa">
+                <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+            </form>
+            
+            <div class="filtros">
+                <label for="categoria">Categoria:</label>
+                <select id="categoria">
+                    <option value="">Todas</option>
+                    <option value="eletronicos">Eletrônicos</option>
+                    <option value="antiguidades">Antiguidades</option>
+                    <option value="livraria">Livraria</option>
+                    <option value="casa">Coisas de Casa</option>
+                </select>
+
+                <label for="ordem">Ordenar por:</label>
+                <select id="ordem">
+                    <option value="mais-recentes">Mais Recentes</option>
+                    <option value="menor-preco">Menor Preço</option>
+                    <option value="maior-preco">Maior Preço</option>
+                </select>
+            </div>
+        </section>
+        
+        <section class="lista-leilao">
+            <article class="leilao-card">
+                <h2>Leilão 1</h2>
+                <img src="" alt="Leilão 1">
+                <p>Descrição do leilão 1.</p>
+            </article>
+            <article class="leilao-card">
+                <h2>Leilão 2</h2>
+                <img src="" alt="Leilão 2">
+                <p>Descrição do leilão 2.</p>
+            </article>
+            <article class="leilao-card">
+                <h2>Leilão 3</h2>
+                <img src="" alt="Leilão 3">
+                <p>Descrição do leilão 3.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer id="rodape">
+        <p>&copy; 2025 Apostaí</p>
+    </footer>
 </body>
 </html>
