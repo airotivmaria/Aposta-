@@ -6,6 +6,35 @@
     <title>Apostaí</title>
 </head>
 <body>
-    
+    <header id="cabecalho">
+        <div class="titulo"><h1>Apostaí</h1></div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="index.html">Lista de Leilões</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>  
+    </header>
+
+    <main>
+        <section class="card-recuperar">
+            <h2>Recuperar Senha</h2>
+            <p class="aviso">Informe o e-mail cadastrado para o link de redefinir senha seja enviado.</p>
+
+            <form class="form-recuperar">
+                <label for="email-recuperar">E-mail cadastrado:</label>
+                <input type="email" id="email-recuperar" name="email-recuperar" required autocomplete="email">
+
+                <button type="submit">Enviar link de recuperação</button>
+            </form>
+
+            <a href="login.html" class="link-voltar">Voltar ao Login</a>
+        </section>
+    </main>
+
+     <footer>
+        <p>&copy; 2025 Apostaí. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
