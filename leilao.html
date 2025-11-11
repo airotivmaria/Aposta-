@@ -6,6 +6,47 @@
     <title>Leilão</title>
 </head>
 <body>
+    <header id="cabecalho">
+        <div class="titulo"><h1>Apostaí</h1></div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="index.html">Lista de Leilões</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>  
+    </header>
+
+    <main>
+        <section class="detalhes-leilao">
+            <h2>Detalhes do Leilão</h2>
+            <div class="leilao-imagem">
+                <img src="" alt="Imagem do item do leilão">
+            </div>
+            
+            <div class="leilao-info">
+                <h2>Nome do produto</h2>
+                <p class="descricao">
+                    Descrição detalhada do item em leilão.
+                </p> 
+            </div>
+
+            <p>Categoria: Eletrônicos</p>
+            <p>Preço Inicial: R$ 100,00</p>
+        </section>
     
+        <section class="leilao-lance">
+            <h3>Dar um lance</h3>
+            <form class="form-lance">
+                    <label for="valor-lance">Seu Lance:</label>
+                    <input type="number" id="valor-lance" name="valor-lance" min="100" required>
+                    <button type="submit">Dar Lance</button>
+            </form>
+        </section>
+    </main>
+    
+     <footer id="rodape">
+        <p>&copy; 2025 Apostaí. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
